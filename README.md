@@ -146,4 +146,6 @@ pytest
 
 ## License
 
-MIT
+The [MIT License](LICENSE) permits commercial use, modification, and redistribution.
+Include the copyright and permission notices in all copies or substantial portions
+of the software.
